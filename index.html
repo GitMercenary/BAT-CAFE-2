@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Hearthstone Café</title>
+    <meta name="description"
+        content="Welcome to The Hearthstone Café - Your Neighborhood Living Room serving warm coffee and hearty meals since 1985.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Georgia&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="container">
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <iconify-icon icon="lucide:coffee" style="font-size: 20px"></iconify-icon>
+                </div>
+                The Hearthstone Café
+            </a>
+            <div class="nav-links">
+                <a href="#history" class="nav-link">Our Story</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#footer" class="nav-link">Visit Us</a>
+            </div>
+            <a href="#" class="btn btn-primary">Book a Table</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="assets/images/hero-bg.jpg" alt="Cozy cafe interior with warm lighting and wooden furniture"
+            class="hero-bg" />
+
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Your<br />Neighborhood Living Room</h1>
+            <p class="hero-text">Serving warm coffee, hearty meals, and family traditions since 1985. Come in, relax,
+                and make yourself at home.</p>
+            <a href="#menu" class="btn btn-secondary hero-btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Intro / Features -->
+    <section class="section container">
+        <h2 class="section-title">A Place to Gather</h2>
+        <p class="section-subtitle">
+            The Hearthstone Café isn't just a place to eat—it's a place to connect. Founded by the Miller family, we
+            believe in slow food, good conversation, and the comfort of a shared meal.
+        </p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:croissant" style="font-size: 24px; color: var(--primary)"></iconify-icon>
+                </div>
+                <h3 class="feature-title">Freshly Baked</h3>
+                <p class="feature-desc">Pastries made from scratch every single morning.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:users" style="font-size: 24px; color: var(--primary)"></iconify-icon>
+                </div>
+                <h3 class="feature-title">Family Owned</h3>
+                <p class="feature-desc">Three generations of care in every cup.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:sprout" style="font-size: 24px; color: var(--primary)"></iconify-icon>
+                </div>
+                <h3 class="feature-title">Locally Sourced</h3>
+                <p class="feature-desc">Ingredients from farmers we know by name.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Hearty comfort food prepared with love and simple, honest ingredients.</p>
+
+            <div class="card menu-card">
+                <div class="menu-grid">
+                    <!-- All Day Breakfast -->
+                    <div>
+                        <div class="menu-col-title">All Day Breakfast</div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Grandma's Buttermilk Pancakes</div>
+                                <div class="menu-item-desc">Stack of three, maple syrup, whipped butter</div>
+                            </div>
+                            <div class="menu-item-price">$12</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">The Hearthstone Skillet</div>
+                                <div class="menu-item-desc">Potatoes, sausage, peppers, onions, two fried eggs</div>
+                            </div>
+                            <div class="menu-item-price">$15</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Avocado Sage Toast</div>
+                                <div class="menu-item-desc">Sourdough, poached egg, chili flakes, sea salt</div>
+                            </div>
+                            <div class="menu-item-price">$13</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Classic Oats</div>
+                                <div class="menu-item-desc">Steel-cut oats, brown sugar, walnuts, berries</div>
+                            </div>
+                            <div class="menu-item-price">$9</div>
+                        </div>
+                    </div>
+
+                    <!-- Sunday Brunch -->
+                    <div>
+                        <div class="menu-col-title">Sunday Brunch</div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Smoked Salmon Benedict</div>
+                                <div class="menu-item-desc">English muffin, hollandaise, dill, capers</div>
+                            </div>
+                            <div class="menu-item-price">$18</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Garden Quiche</div>
+                                <div class="menu-item-desc">Spinach, gruyère, sun-dried tomatoes, side salad</div>
+                            </div>
+                            <div class="menu-item-price">$14</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">Brioche French Toast</div>
+                                <div class="menu-item-desc">Caramelized bananas, pecans, vanilla cream</div>
+                            </div>
+                            <div class="menu-item-price">$16</div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-details">
+                                <div class="menu-item-name">House Mimosa Pitcher</div>
+                                <div class="menu-item-desc">Fresh squeezed orange juice, sparkling wine</div>
+                            </div>
+                            <div class="menu-item-price">$28</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-cta">
+                    <a href="#" class="btn btn-primary">View Full Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our History -->
+    <section id="history" class="section container">
+        <h2 class="section-title">Our History</h2>
+        <p class="section-subtitle">A timeline of our journey from a small coffee cart to a neighborhood staple.</p>
+
+        <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-img">
+                    <img src="assets/images/timeline-1.jpg" alt="Original storefront 1985, vintage sepia tone" />
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">1985</span>
+                    <h3 style="margin: 0 0 8px 0; font-size: 20px">The Beginning</h3>
+                    <p style="margin: 0; color: var(--muted-foreground)">Arthur and Martha Miller opened the doors with
+                        just three tables and a used espresso machine.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-img">
+                    <img src="assets/images/timeline-2.jpg" alt="Expansion construction renovation 1990s" />
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">1998</span>
+                    <h3 style="margin: 0 0 8px 0; font-size: 20px">Growing Together</h3>
+                    <p style="margin: 0; color: var(--muted-foreground)">We knocked down the wall to the neighboring
+                        shop, doubling our space to host larger community gatherings.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-img">
+                    <img src="assets/images/timeline-3.jpg" alt="Modern cozy cafe interior with people talking" />
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Today</span>
+                    <h3 style="margin: 0 0 8px 0; font-size: 20px">Passing the Torch</h3>
+                    <p style="margin: 0; color: var(--muted-foreground)">The grandkids now run the Sunday brunch
+                        service, keeping the family tradition alive for a new generation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Events -->
+    <section id="events" class="section events-section">
+        <div class="container">
+            <h2 class="section-title">Community Events</h2>
+            <p class="section-subtitle">Join us for local music, book clubs, and seasonal celebrations.</p>
+
+            <div class="events-grid">
+                <!-- Jazz Night -->
+                <div class="event-card">
+                    <img src="assets/images/event-jazz.jpg" alt="Live jazz band performing in a cozy cafe"
+                        class="event-img" />
+                    <div class="event-body">
+                        <span class="event-date">Every Friday, 7PM</span>
+                        <h3 style="font-size: 20px; margin: 0 0 8px 0">Friday Night Jazz</h3>
+                        <p style="color: var(--muted-foreground); flex: 1">Local quartets play smooth favorites while
+                            you enjoy wine and dessert.</p>
+                        <a href="#" class="event-link">Reserve a Seat →</a>
+                    </div>
+                </div>
+
+                <!-- Book Club -->
+                <div class="event-card">
+                    <img src="assets/images/event-bookclub.jpg" alt="Group of people discussing books in a cafe"
+                        class="event-img" />
+                    <div class="event-body">
+                        <span class="event-date">Aug 15, 6PM</span>
+                        <h3 style="font-size: 20px; margin: 0 0 8px 0">Neighborhood Book Club</h3>
+                        <p style="color: var(--muted-foreground); flex: 1">Discussing "The Old Way Home" with special
+                            guest author Sarah Jenkins.</p>
+                        <a href="#" class="event-link">Sign Up Free →</a>
+                    </div>
+                </div>
+
+                <!-- Fall Harvest -->
+                <div class="event-card">
+                    <img src="assets/images/event-harvest.jpg"
+                        alt="Harvest festival food display with pumpkins and pies" class="event-img" />
+                    <div class="event-body">
+                        <span class="event-date">Sept 21, 10AM</span>
+                        <h3 style="font-size: 20px; margin: 0 0 8px 0">Fall Harvest Market</h3>
+                        <p style="color: var(--muted-foreground); flex: 1">Shop fresh produce, jams, and crafts from
+                            local artisans on our patio.</p>
+                        <a href="#" class="event-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Location -->
+    <footer id="footer" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Visit Us</h3>
+                <p style="margin-bottom: 24px; color: rgba(255, 255, 255, 0.8); max-width: 400px;">
+                    We're located in the heart of the historic district, right across from the old library. Street
+                    parking is available.
+                </p>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <iconify-icon icon="lucide:map-pin" style="font-size: 20px"></iconify-icon>
+                    </div>
+                    <div>
+                        <div style="font-weight: 600; margin-bottom: 4px">Address</div>
+                        <div style="color: rgba(255, 255, 255, 0.8)">
+                            124 Maple Avenue<br />Riverton, VT 05676
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <iconify-icon icon="lucide:clock" style="font-size: 20px"></iconify-icon>
+                    </div>
+                    <div>
+                        <div style="font-weight: 600; margin-bottom: 4px">Hours</div>
+                        <div style="color: rgba(255, 255, 255, 0.8)">
+                            Mon-Fri: 7am - 8pm<br />
+                            Sat-Sun: 8am - 9pm
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <iconify-icon icon="lucide:phone" style="font-size: 20px"></iconify-icon>
+                    </div>
+                    <div>
+                        <div style="font-weight: 600; margin-bottom: 4px">Contact</div>
+                        <div style="color: rgba(255, 255, 255, 0.8)">
+                            (802) 555-0123<br />hello@hearthstonecafe.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-map">
+                <!-- IMPORTANT: In a real deployment, you must obtain a valid Google Maps API Key or use an embed iframe. -->
+                <img src="assets/images/map.png" alt="Map location showing 124 Maple Avenue, Riverton, VT"
+                    style="width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © 2024 The Hearthstone Café. All rights reserved.
+        </div>
+    </footer>
+</body>
+
+</html>
